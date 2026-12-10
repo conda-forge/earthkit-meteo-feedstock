@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.3.0"
+  version: "1.4.0"
 
 package:
   name: earthkit-meteo
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/e/earthkit-meteo/earthkit_meteo-${{ version }}.tar.gz
-  sha256: 120d8690a7eb2e3db76ba4ed2290fa271c5729f84c60c08c81b6eeb81acff4fd
+  sha256: 0c740352a209482b43a633721d71ad444a79dec55b88cba269563dd8b4f6ebec
 
 build:
   number: 0
